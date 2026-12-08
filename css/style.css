@@ -24,7 +24,7 @@ html {
 body {
     margin: 0;
     color: var(--text);
-    background: #FF0000;
+    background: rgba #FFFFFF;
     font-family: 'DM Sans', sans-serif;
     line-height: 1.65;
 }
