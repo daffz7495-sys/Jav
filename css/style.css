@@ -24,7 +24,7 @@ html {
 body {
     margin: 0;
     color: var(--text);
-    background: radial-gradient(ellipse at top, #123d2e 0%, #071f18 48%, #041710 100%);
+    background: radial-gradient(ellipse at top, #FF0000)
     font-family: 'DM Sans', sans-serif;
     line-height: 1.65;
 }
