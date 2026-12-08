@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan | Java Jamu</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <img src="../gambar/logo-javajamu.png" alt="Logo Java Jamu">
+    </a>
+
+    <button id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+
+    <nav id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="pemesanan.html">Pemesanan</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <p class="eyebrow">PESAN DENGAN MUDAH</p>
+        <h1>Formulir Pemesanan</h1>
+        <p>Isi data dan pilih produk untuk membuat ringkasan pesanan.</p>
+    </section>
+
+    <section class="section order-section">
+
+        <form id="formPesanan" class="order-form">
+
+            <label for="namaPelanggan">Nama pelanggan</label>
+            <input id="namaPelanggan" name="nama" type="text" placeholder="Masukkan nama" required>
+
+            <label for="nomorTelepon">Nomor WhatsApp</label>
+            <input id="nomorTelepon" name="telepon" type="tel" placeholder="08xxxxxxxxxx" required>
+
+            <label for="pilihProduk">Pilih produk</label>
+            <select id="pilihProduk" name="produk" required>
+                <option value="">-- Pilih jamu --</option>
+            </select>
+
+            <label for="jumlahProduk">Jumlah botol</label>
+            <input id="jumlahProduk" name="jumlah" type="number" min="1" value="1" required>
+
+            <label for="tambahan">Tambahan (opsional)</label>
+            <select id="tambahan" name="tambahan">
+                <option value="">Tanpa tambahan</option>
+                <option value="Madu">Madu (+Rp2.500)</option>
+                <option value="Jeruk Nipis">Jeruk Nipis (+Rp1.500)</option>
+                <option value="Daun Mint">Daun Mint (+Rp1.500)</option>
+            </select>
+
+            <label for="alamatPelanggan">Alamat / catatan</label>
+            <textarea id="alamatPelanggan" name="alamat" rows="3" placeholder="Alamat atau catatan pesanan"></textarea>
+
+            <button class="btn-primary" type="submit">Buat Ringkasan Pesanan</button>
+
+        </form>
+
+        <div id="struk" class="receipt hidden">
+            <h2>Ringkasan Pesanan</h2>
+
+            <div id="isiStruk"></div>
+
+            <button id="btnKirimWhatsApp" class="btn-primary" type="button">
+                Kirim Pesanan ke WhatsApp
+            </button>
+
+            <p class="receipt-note">
+                Pesanan akan dibuka di WhatsApp untuk dikonfirmasi kepada penjual.
+            </p>
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <p><strong>JAVA JAMU</strong> — SEDUH • NIKMATI • CERITAKAN</p>
+    <p>Minuman jamu tradisional dengan cita rasa alami.</p>
+    <small>© 2026 Java Jamu. Website proyek sekolah.</small>
+</footer>
+
+</body>
+</html>
